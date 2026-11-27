@@ -1,4 +1,4 @@
-load the tickets into a database, safely
+Load the tickets into a database, safely (Data loading and database fundamentals)
 
 1. SQLite: a database live in one file, using it by import sqlite3
 

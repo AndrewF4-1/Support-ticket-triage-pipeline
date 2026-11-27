@@ -1,4 +1,4 @@
-# Day 2 – loading and describing tickets
+# Day 2 – loading and describing tickets(Data exploration using Python)
 
 ## Tools I used
 

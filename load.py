@@ -21,9 +21,9 @@ for ticket in load_jsonl_file("C:/ticket-triage/data/tickets.jsonl"):
       ticket["true_priority"], int(ticket["true_refund"])))
 
 a = cur.execute("SELECT * FROM tickets").fetchall()
-b = cur.execute('SELECT COUNT(*) FROM tickets GROUP BY true_category')
+b = cur.execute('SELECT COUNT(*) FROM tickets GROUP BY true_category').fetchall()
 con.commit()
 print(a)
-print(b.fetchall())
+print(b)
 
 con.close()

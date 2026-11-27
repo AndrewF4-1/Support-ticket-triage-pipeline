@@ -11,3 +11,9 @@
     . Forgot password, cannot access shopping account, reset link doesn't arrive
 6. Other:
     . Store hourse, locations, discounts
+
+
+LABELLING RULES:
+- if the problems of shipping, then most return
+- if product fault, then most return
+- if billing, then other refund
