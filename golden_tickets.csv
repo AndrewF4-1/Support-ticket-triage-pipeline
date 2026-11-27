@@ -1,0 +1,52 @@
+id, category
+T00300, returns, product_faulty
+T00301, shipping
+T00302, shipping, product_faulty
+T00303, product_faulty
+T00304, account_access, returns
+T00305, product_faulty
+T00306, billing
+T00307, returns, billing
+T00308, account_access
+T00309, shipping
+T00310, shipping, account_access
+T00311, product_faulty, shipping
+T00312, billing, account_access
+T00313, billing
+T00314, shipping
+T00315, account_access
+T00316, returns
+T00317, returns, product_faulty
+T00318, product_faulty, returns
+T00319, shipping
+T00320, returns
+T00321, returns
+T00322, other
+T00323, shipping
+T00324, billing
+T00325, account_access
+T00326, billing, product_faulty
+T00327, billing, shipping
+T00328, account_access
+T00329, account_access, product_faulty
+T00330, product_faulty
+T00331, shipping, account_access
+T00332, product_faulty
+T00333, shipping
+T00334, returns
+T00335, product_faulty
+T00336, account_access
+T00337, other
+T00338, billing
+T00339, prodduct_faulty
+T00340, returns
+T00341, account_access
+T00342, billing
+T00343, product_faulty
+T00344, returns
+T00345, product_faulty
+T00346, other
+T00347, shipping, other
+T00348, shipping
+T00349, shipping
+T00350, product_faulty
