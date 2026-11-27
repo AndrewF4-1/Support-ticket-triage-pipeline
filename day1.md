@@ -1,8 +1,8 @@
-## Data labelling also called annotation
+## Annotation: annotation guidelines
 6 types of conplaint to label:
-1. Billing: when a customer the fee, transaction, invoice such as overcharged or being charged wrong amount or the product price and payment doesn't match
+1. Billing: when a customer the fee, transaction, invoice/receipt such as overcharged or being charged wrong amount or the product price and payment doesn't match
 2. Shipping: problem about losing the package, late delivery, no tracking number on the package, wrong address, the package marked arrived but the receiver hasn't got the package.
-3. returns: most cases will apear with the 'return' word.
+3. returns: customer receive the package and want to send it back for some reasons such as exchange, oversize or don't want it anymore
 4. product fault: the product is faulty due to delivery, warehouse or supplier such as the customer prove the package is damaged or defective out of the the box
 5. account access: customer cannot access the app or not receive the link to access or reset password or anything involved in logging in the app
 6. other: enquiries about discount, trading hours, hiring, etc
